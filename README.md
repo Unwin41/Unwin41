@@ -14,6 +14,7 @@ I build things from scratch, from an operating system to small games, and fix bu
 |---|---|---|
 | [**danielmiessler/Fabric**](https://github.com/danielmiessler/Fabric) | ![Stars](https://img.shields.io/github/stars/danielmiessler/Fabric?style=flat&label=%E2%98%85) | Title casing turned `don't` into `Don'T` and `1st` into `1St` ([#2499](https://github.com/danielmiessler/Fabric/pull/2499)) |
 | [**zeromicro/go-zero**](https://github.com/zeromicro/go-zero) | ![Stars](https://img.shields.io/github/stars/zeromicro/go-zero?style=flat&label=%E2%98%85) | `Gunzip` cut data over 100 MB without an error ([#6030](https://github.com/zeromicro/go-zero/pull/6030)) |
+| [**dry-python/returns**](https://github.com/dry-python/returns) | ![Stars](https://img.shields.io/github/stars/dry-python/returns?style=flat&label=%E2%98%85) | The mypy plugin rejected `flow(1, *steps)` with a false error; it now infers the real types ([#2651](https://github.com/dry-python/returns/pull/2651)) |
 | [**ossf/cve-bin-tool**](https://github.com/ossf/cve-bin-tool) | ![Stars](https://img.shields.io/github/stars/ossf/cve-bin-tool?style=flat&label=%E2%98%85) | Go and Swift package names lost their dots, so `go.uuid` became `gouuid` ([#6639](https://github.com/ossf/cve-bin-tool/pull/6639)) |
 
 [All my merged pull requests →](https://github.com/search?q=author%3AUnwin41+is%3Apr+is%3Amerged+-user%3AUnwin41&type=pullrequests)
