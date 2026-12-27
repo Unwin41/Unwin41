@@ -6,7 +6,7 @@ I build things from scratch, from an operating system to small games, and fix bu
 
 [**Larp**](https://github.com/Unwin41/Larp) runs on x86_64 PCs and has its own kernel, drivers, file systems, TCP/IP stack, TLS client, shell and graphical desktop. Its interface is in Turkish.
 
-[![Larp desktop](https://raw.githubusercontent.com/Unwin41/Larp/HEAD/docs/screenshots/desktop-network.png)](https://github.com/Unwin41/Larp)
+[![Larp demo](https://raw.githubusercontent.com/Unwin41/Larp/HEAD/docs/screenshots/larp-demo.gif)](https://github.com/Unwin41/Larp)
 
 ### Merged contributions
 
