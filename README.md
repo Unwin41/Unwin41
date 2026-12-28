@@ -12,6 +12,7 @@ I build things from scratch, from an operating system to small games, and fix bu
 
 | Project | Stars | What I fixed |
 |---|---|---|
+| [**usememos/memos**](https://github.com/usememos/memos) | ![Stars](https://img.shields.io/github/stars/usememos/memos?style=flat&label=%E2%98%85) | Exported ZIP files kept characters that Windows forbids in file names, like `what?.png` ([#6932](https://github.com/usememos/memos/pull/6932)) |
 | [**danielmiessler/Fabric**](https://github.com/danielmiessler/Fabric) | ![Stars](https://img.shields.io/github/stars/danielmiessler/Fabric?style=flat&label=%E2%98%85) | Title casing turned `don't` into `Don'T` and `1st` into `1St` ([#2499](https://github.com/danielmiessler/Fabric/pull/2499)) |
 | [**zeromicro/go-zero**](https://github.com/zeromicro/go-zero) | ![Stars](https://img.shields.io/github/stars/zeromicro/go-zero?style=flat&label=%E2%98%85) | `Gunzip` cut data over 100 MB without an error ([#6030](https://github.com/zeromicro/go-zero/pull/6030)) |
 | [**dry-python/returns**](https://github.com/dry-python/returns) | ![Stars](https://img.shields.io/github/stars/dry-python/returns?style=flat&label=%E2%98%85) | The mypy plugin rejected `flow(1, *steps)` with a false error; it now infers the real types ([#2651](https://github.com/dry-python/returns/pull/2651)) |
